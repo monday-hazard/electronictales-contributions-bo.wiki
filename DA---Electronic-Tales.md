@@ -9,7 +9,7 @@
 
 ## CSS - Animations
 
-Animation pour titre néon:
+- Animation pour titre néon:
 
 .flicker {
   animation: flicker 6s infinite;
