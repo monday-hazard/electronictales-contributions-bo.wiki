@@ -3,13 +3,13 @@
 Basic text: 'Montserrat', sans-serif;
 
 Titles (h2, h3): 
-  font-family: 'Dosis', sans-serif;
-  text-transform: uppercase;
-  font-weight: 400;
+font-family: 'Dosis', sans-serif;
+text-transform: uppercase;
+font-weight: 400;
 
 .neon {
-  text-shadow: rgb(0, 225, 255) 0px 0px 0.4em, rgb(0, 225, 255) 0px 0px 0.8em,
-    rgb(0, 255, 255) 0px 0px 1.6rem;
+text-shadow: rgb(0, 225, 255) 0px 0px 0.4em, rgb(0, 225, 255) 0px 0px 0.8em,
+rgb(0, 255, 255) 0px 0px 1.6rem;
 }
 
 ## Couleurs
